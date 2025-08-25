@@ -1,0 +1,23 @@
+{
+  "name": "ai-learning-platform",
+  "version": "1.0.0",
+  "description": "A modern AI learning platform with course management and progress tracking",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8080 -o",
+    "dev": "http-server -p 8080 -o -c-1",
+    "build": "echo 'No build step required for static HTML'"
+  },
+  "keywords": [
+    "ai",
+    "learning",
+    "education",
+    "courses",
+    "progress-tracking"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
